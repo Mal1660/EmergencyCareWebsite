@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Emergency Care</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="page-wrapper">
+<header>
+<img src="images/logo.png" class="logo" alt="Logo">
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="about.html">About</a></li>
+<li><a class="active" href="contact.html">Contact</a></li>
+<li><a class="emergency-btn" href="emergency.html">Emergency</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero small-hero fade-in">
+<img src="images/hero.jpg" class="bg-img" onerror="this.src='images/placeholder.png';">
+<div class="overlay"></div>
+<div class="content">
+<h1>Contact Emergency Care</h1>
+<p>Reach out to us for inquiries, appointments, or medical support.</p>
+</div>
+</section>
+
+<section class="container fade-in">
+<div class="contact-grid">
+<div class="card-form">
+<h3>Send Us a Message</h3>
+<form>
+<input class="input" type="text" placeholder="Full Name">
+<input class="input" type="email" placeholder="Email Address">
+<textarea class="input" rows="5" placeholder="Message"></textarea>
+<button type="submit" class="btn primary submit">Send Message</button>
+</form>
+</div>
+
+<div class="card-form">
+<h3>Our Location</h3>
+<p>123 Health St, St. John's, Antigua</p>
+<p>Email: info@emergencycare.ag</p>
+<p>Phone: +1 268 555 1234</p>
+</div>
+</div>
+</section>
+
+<footer class="footer fade-in">
+<p>© 2025 Emergency Care • St. John's, Antigua</p>
+</footer>
+</div>
+
+<script src="scripts.js"></script>
+<script>
+window.addEventListener('scroll',function(){
+document.querySelectorAll('.fade-in').forEach(el=>{
+let rect=el.getBoundingClientRect();
+if(rect.top<window.innerHeight-60){el.classList.add('appear');}
+})
+});
+</script>
+
+</body>
+</html>

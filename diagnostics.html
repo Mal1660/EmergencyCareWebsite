@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diagnostics - Emergency Care</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="page-wrapper">
+<header>
+<img src="images/logo.png" class="logo" alt="Logo">
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a class="emergency-btn" href="emergency.html">Emergency</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero small-hero fade-in">
+<img src="images/diagnostics.png" class="bg-img" onerror="this.src='images/placeholder.png';">
+<div class="overlay"></div>
+<div class="content">
+<h1>Diagnostics Services</h1>
+<p>Fast and accurate testing to assess your medical condition promptly.</p>
+</div>
+</section>
+
+<section class="services-section fade-in">
+<h2 style="text-align:center;margin-bottom:30px;">Our Diagnostic Services</h2>
+<div class="services-grid">
+<div class="service-card">
+<img src="images/diagnostics.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Blood Tests</h3>
+<p>Quick and accurate blood work with same-day results when possible.</p>
+</div>
+<div class="service-card">
+<img src="images/diagnostics.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>X-Ray Imaging</h3>
+<p>On-site X-rays for bone and tissue assessments with fast reporting.</p>
+</div>
+<div class="service-card">
+<img src="images/diagnostics.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>ECG & Heart Monitoring</h3>
+<p>Immediate heart function assessment for urgent and routine care.</p>
+</div>
+</div>
+</section>
+
+<section class="team-section fade-in">
+<h2 style="text-align:center;margin-bottom:30px;">Meet Our Diagnostic Specialists</h2>
+<div class="team-grid">
+<div class="member">
+<div class="ring"><img src="images/team3.jpg" onerror="this.src='images/placeholder.png';"></div>
+<h4>Dr. Sarah Lin</h4>
+<p>Head of Diagnostics</p>
+</div>
+<div class="member">
+<div class="ring"><img src="images/team2.jpg" onerror="this.src='images/placeholder.png';"></div>
+<h4>Nurse Mark Anthony</h4>
+<p>Diagnostics Support</p>
+</div>
+</div>
+</section>
+
+<footer class="footer fade-in">
+<p>© 2025 Emergency Care • St. John's, Antigua</p>
+</footer>
+</div>
+
+<script src="scripts.js"></script>
+<script>
+window.addEventListener('scroll',function(){
+document.querySelectorAll('.fade-in').forEach(el=>{
+let rect=el.getBoundingClientRect();
+if(rect.top<window.innerHeight-60){el.classList.add('appear');}
+})
+});
+</script>
+
+</body>
+</html>

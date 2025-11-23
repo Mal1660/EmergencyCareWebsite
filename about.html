@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Emergency Care</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="page-wrapper">
+<header>
+<img src="images/logo.png" class="logo" alt="Logo">
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a class="active" href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a class="emergency-btn" href="emergency.html">Emergency</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero small-hero fade-in">
+<img src="images/hospital.jpg" class="bg-img" onerror="this.src='images/placeholder.png';">
+<div class="overlay"></div>
+<div class="content">
+<h1>About Emergency Care</h1>
+<p>Providing fast, reliable, and professional medical services in Antigua for over 10 years.</p>
+</div>
+</section>
+
+<section class="about-section fade-in">
+<h2 style="text-align:center;margin-bottom:30px;">Our Mission</h2>
+<p style="max-width:800px;margin:auto;text-align:center;">We aim to provide quick, professional, and compassionate healthcare services to every patient, ensuring that everyone receives the attention they deserve during emergencies or routine care.</p>
+</section>
+
+<section class="team-section fade-in">
+<h2 style="text-align:center;margin-bottom:30px;">Meet Our Team</h2>
+<div class="team-grid">
+<div class="member">
+<div class="ring"><img src="images/team1.jpg" onerror="this.src='images/placeholder.png';"></div>
+<h4>Dr. Alicia James</h4>
+<p>Chief Surgeon</p>
+</div>
+<div class="member">
+<div class="ring"><img src="images/team2.jpg" onerror="this.src='images/placeholder.png';"></div>
+<h4>Nurse Mark Anthony</h4>
+<p>Head Nurse</p>
+</div>
+<div class="member">
+<div class="ring"><img src="images/team3.jpg" onerror="this.src='images/placeholder.png';"></div>
+<h4>Dr. Sarah Lin</h4>
+<p>Diagnostics Specialist</p>
+</div>
+</div>
+</section>
+
+<footer class="footer fade-in">
+<p>© 2025 Emergency Care • St. John's, Antigua</p>
+</footer>
+</div>
+
+<script src="scripts.js"></script>
+<script>
+window.addEventListener('scroll',function(){
+document.querySelectorAll('.fade-in').forEach(el=>{
+let rect=el.getBoundingClientRect();
+if(rect.top<window.innerHeight-60){el.classList.add('appear');}
+})
+});
+</script>
+
+</body>
+</html>

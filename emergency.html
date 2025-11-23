@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency - Emergency Care</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="page-wrapper">
+<header>
+<img src="images/logo.png" class="logo" alt="Logo">
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a class="emergency-btn active" href="emergency.html">Emergency</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero small-hero fade-in">
+<img src="images/hero.jpg" class="bg-img" onerror="this.src='images/placeholder.png';">
+<div class="overlay"></div>
+<div class="content">
+<h1>Emergency Services</h1>
+<p>If you have a medical emergency, call us immediately or come to our facility.</p>
+<div class="alert big-call">
+<strong>Call Now:</strong> +1 268 555 1234
+</div>
+</div>
+</section>
+
+<section class="container fade-in">
+<h2 style="text-align:center;margin-bottom:25px;">What We Offer in Emergencies</h2>
+<ul style="max-width:700px;margin:auto;list-style:none;padding:0;">
+<li>24/7 Urgent Care for injuries and trauma</li>
+<li>Advanced life support and ambulance services</li>
+<li>Rapid diagnostics and imaging</li>
+<li>Wound treatment and stabilization</li>
+<li>Vaccination and infection control</li>
+</ul>
+</section>
+
+<footer class="footer fade-in">
+<p>© 2025 Emergency Care • St. John's, Antigua</p>
+</footer>
+</div>
+
+<script src="scripts.js"></script>
+<script>
+window.addEventListener('scroll',function(){
+document.querySelectorAll('.fade-in').forEach(el=>{
+let rect=el.getBoundingClientRect();
+if(rect.top<window.innerHeight-60){el.classList.add('appear');}
+})
+});
+</script>
+
+</body>
+</html>

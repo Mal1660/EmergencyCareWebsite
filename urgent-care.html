@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urgent Care - Emergency Care</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="page-wrapper">
+<header>
+<img src="images/logo.png" class="logo" alt="Logo">
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a class="emergency-btn" href="emergency.html">Emergency</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero small-hero fade-in">
+<img src="images/urgent-care.png" class="bg-img" onerror="this.src='images/placeholder.png';">
+<div class="overlay"></div>
+<div class="content">
+<h1>Urgent Care Services</h1>
+<p>Fast and reliable treatment for non-life-threatening medical emergencies.</p>
+</div>
+</section>
+
+<section class="services-section fade-in">
+<h2 style="text-align:center;margin-bottom:30px;">What We Offer</h2>
+<div class="services-grid">
+
+<div class="service-card">
+<img src="images/urgent-care.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Injury Treatment</h3>
+<p>Sprains, cuts, burns, fractures, and minor trauma care with rapid attention.</p>
+</div>
+
+<div class="service-card">
+<img src="images/wound-treatment.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Wound Care</h3>
+<p>Cleaning, stitching, and dressing of wounds to prevent infection and speed recovery.</p>
+</div>
+
+<div class="service-card">
+<img src="images/diagnostics.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>On-Site Diagnostics</h3>
+<p>Quick blood tests, ECG, X-ray, and basic imaging to assess urgent conditions.</p>
+</div>
+
+<div class="service-card">
+<img src="images/vaccinations.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Preventive Care</h3>
+<p>Vaccinations, boosters, and check-ups to prevent illnesses that may require urgent care.</p>
+</div>
+
+</div>
+</section>
+
+<section class="team-section fade-in">
+<h2 style="text-align:center;margin-bottom:30px;">Meet the Urgent Care Team</h2>
+<div class="team-grid">
+<div class="member">
+<div class="ring"><img src="images/team1.jpg" onerror="this.src='images/placeholder.png';"></div>
+<h4>Dr. Alicia James</h4>
+<p>Lead Urgent Care Physician</p>
+</div>
+<div class="member">
+<div class="ring"><img src="images/team2.jpg" onerror="this.src='images/placeholder.png';"></div>
+<h4>Nurse Mark Anthony</h4>
+<p>Head Nurse</p>
+</div>
+</div>
+</section>
+
+<footer class="footer fade-in">
+<p>© 2025 Emergency Care • St. John's, Antigua</p>
+</footer>
+</div>
+
+<script src="scripts.js"></script>
+<script>
+window.addEventListener('scroll',function(){
+document.querySelectorAll('.fade-in').forEach(el=>{
+let rect=el.getBoundingClientRect();
+if(rect.top<window.innerHeight-60){el.classList.add('appear');}
+})
+});
+</script>
+
+</body>
+</html>

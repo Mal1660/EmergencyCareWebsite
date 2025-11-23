@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services - Emergency Care</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="page-wrapper">
+<header>
+<img src="images/logo.png" class="logo" alt="Logo">
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a class="emergency-btn" href="emergency.html">Emergency</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero small-hero fade-in">
+<img src="images/hospital.jpg" class="bg-img" onerror="this.src='images/placeholder.png';">
+<div class="overlay"></div>
+<div class="content">
+<h1>Our Services</h1>
+<p>Explore our comprehensive medical services for urgent care, diagnostics, and more.</p>
+</div>
+</section>
+
+<section class="services-section fade-in">
+<h2 style="text-align:center;margin-bottom:30px;">What We Offer</h2>
+<div class="services-grid">
+
+<a href="urgent-care.html" class="service-card">
+<img src="images/urgent-care.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Urgent Care</h3>
+<p>Fast treatment for non-life-threatening medical emergencies.</p>
+</a>
+
+<a href="diagnostics.html" class="service-card">
+<img src="images/diagnostics.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Diagnostics</h3>
+<p>Quick on-site tests and imaging for accurate assessments.</p>
+</a>
+
+<a href="wound-treatment.html" class="service-card">
+<img src="images/wound-treatment.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Wound Treatment</h3>
+<p>Expert care for cuts, burns, and minor injuries.</p>
+</a>
+
+<a href="vaccinations.html" class="service-card">
+<img src="images/vaccinations.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Vaccinations</h3>
+<p>Keep yourself protected with up-to-date immunizations.</p>
+</a>
+
+<a href="emergency-response.html" class="service-card">
+<img src="images/emergency-response.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Emergency Response</h3>
+<p>Rapid response for serious injuries and trauma cases.</p>
+</a>
+
+</div>
+</section>
+
+<footer class="footer fade-in">
+<p>© 2025 Emergency Care • St. John's, Antigua</p>
+</footer>
+</div>
+
+<script src="scripts.js"></script>
+<script>
+window.addEventListener('scroll',function(){
+document.querySelectorAll('.fade-in').forEach(el=>{
+let rect=el.getBoundingClientRect();
+if(rect.top<window.innerHeight-60){el.classList.add('appear');}
+})
+});
+</script>
+
+</body>
+</html>

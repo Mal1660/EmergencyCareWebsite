@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency Care - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="page-wrapper">
+<header>
+<img src="images/logo.png" class="logo" alt="Logo">
+<nav>
+<ul>
+<li><a class="active" href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a class="emergency-btn" href="emergency.html">Emergency</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero fade-in">
+<img src="images/hero.jpg" class="bg-img" onerror="this.src='images/placeholder.png';">
+<div class="overlay"></div>
+<div class="content">
+<div class="kicker">We Care Fast</div>
+<h1>24/7 Emergency Medical Services in Antigua</h1>
+<p>Your health is our priority — urgent care, diagnostics, wound treatment, vaccinations, and more.</p>
+<a href="services.html" class="btn primary">View Services</a>
+</div>
+</section>
+
+<section class="services-section fade-in">
+<h2 style="text-align:center;margin-bottom:30px;">Our Services</h2>
+<div class="services-grid">
+
+<div class="service-card">
+<img src="images/urgent-care.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Urgent Care</h3>
+<p>Fast treatment for injuries, fever, and non-life-threatening emergencies.</p>
+</div>
+
+<div class="service-card">
+<img src="images/diagnostics.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Diagnostics</h3>
+<p>On-site X-rays, blood work, ECG scanning, and real-time medical imaging.</p>
+</div>
+
+<div class="service-card">
+<img src="images/wound-treatment.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Wound Treatment</h3>
+<p>Stitches, bandaging, infection control, and rapid wound care procedures.</p>
+</div>
+
+<div class="service-card">
+<img src="images/vaccinations.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Vaccinations</h3>
+<p>Flu shots, boosters, travel vaccines, and immunization tracking.</p>
+</div>
+
+<div class="service-card">
+<img src="images/emergency-response.png" class="service-icon" onerror="this.src='images/placeholder.png';">
+<h3>Emergency Response</h3>
+<p>Rapid response for serious injuries, trauma, and severe medical conditions.</p>
+</div>
+
+</div>
+</section>
+
+<section class="team-section fade-in">
+<h2 style="text-align:center;margin-bottom:30px;">Meet Our Team</h2>
+<div class="team-grid">
+<div class="member">
+<div class="ring"><img src="images/team1.jpg" onerror="this.src='images/placeholder.png';"></div>
+<h4>Dr. Alicia James</h4>
+<p>Chief Surgeon</p>
+</div>
+<div class="member">
+<div class="ring"><img src="images/team2.jpg" onerror="this.src='images/placeholder.png';"></div>
+<h4>Nurse Mark Anthony</h4>
+<p>Head Nurse</p>
+</div>
+<div class="member">
+<div class="ring"><img src="images/team3.jpg" onerror="this.src='images/placeholder.png';"></div>
+<h4>Dr. Sarah Lin</h4>
+<p>Diagnostics Specialist</p>
+</div>
+</div>
+</section>
+
+<footer class="footer fade-in">
+<p>© 2025 Emergency Care • St. John's, Antigua</p>
+</footer>
+</div>
+
+<script src="scripts.js"></script>
+<script>
+window.addEventListener('scroll',function(){
+document.querySelectorAll('.fade-in').forEach(el=>{
+let rect=el.getBoundingClientRect();
+if(rect.top<window.innerHeight-60){el.classList.add('appear');}
+})
+});
+</script>
+
+</body>
+</html>
